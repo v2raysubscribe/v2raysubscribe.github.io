@@ -1,4 +1,4 @@
-# 11月15日→18.7M/S|免费节点Clash节点/V2ray节点/SSR节点/Shadowrocket节点/Singbox节点2026年最新订阅链接地址  更新时间 2026-11-15 09:41:41
+# 11月22日→18.9M/S|免费节点V2ray节点/SSR节点/Clash节点/Shadowrocket节点/Singbox节点2026年最新订阅链接地址  更新时间 2026-11-22 07:55:46
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://v2raysubscribe.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://v2raysubscribe.github.io/uploads/2026/11/0-20261115.yaml
-- https://v2raysubscribe.github.io/uploads/2026/11/1-20261115.yaml
-- https://v2raysubscribe.github.io/uploads/2026/11/2-20261115.yaml
-- https://v2raysubscribe.github.io/uploads/2026/11/3-20261115.yaml
-- https://v2raysubscribe.github.io/uploads/2026/11/4-20261115.yaml
+- https://v2raysubscribe.github.io/uploads/2026/11/0-20261122.yaml
+- https://v2raysubscribe.github.io/uploads/2026/11/1-20261122.yaml
+- https://v2raysubscribe.github.io/uploads/2026/11/2-20261122.yaml
+- https://v2raysubscribe.github.io/uploads/2026/11/3-20261122.yaml
+- https://v2raysubscribe.github.io/uploads/2026/11/4-20261122.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://v2raysubscribe.github.io/uploads/2026/11/0-20261115.txt
-- https://v2raysubscribe.github.io/uploads/2026/11/1-20261115.txt
-- https://v2raysubscribe.github.io/uploads/2026/11/2-20261115.txt
-- https://v2raysubscribe.github.io/uploads/2026/11/3-20261115.txt
-- https://v2raysubscribe.github.io/uploads/2026/11/4-20261115.txt
+- https://v2raysubscribe.github.io/uploads/2026/11/0-20261122.txt
+- https://v2raysubscribe.github.io/uploads/2026/11/1-20261122.txt
+- https://v2raysubscribe.github.io/uploads/2026/11/2-20261122.txt
+- https://v2raysubscribe.github.io/uploads/2026/11/3-20261122.txt
+- https://v2raysubscribe.github.io/uploads/2026/11/4-20261122.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://v2raysubscribe.github.io/uploads/2026/11/20261115.json
+- https://v2raysubscribe.github.io/uploads/2026/11/20261122.json
 
 ## 更多Clash节点订阅 ：
 
